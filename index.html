@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Square Marketing - Bold Architecture</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.150.1/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.150.1/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="scroll-track"></div>
+    <div id="canvas-container"></div>
+
+    <header id="main-nav">
+      <div class="logo-placeholder">THE FUTURES<br />GUILD</div>
+
+      <div class="nav-pills desktop-nav">
+        <span>About Us</span><span>Services</span><span>Contact</span>
+      </div>
+
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <span>About Us</span><span>Services</span><span>Contact</span>
+    </div>
+
+    <div class="hero-content">
+      <div id="cp-1" class="checkpoint align-left active">
+        <h1>Guiding your<br />digital success.</h1>
+        <p>
+          Welcome to The Futures Guild. We provide reliable, high-quality
+          digital solutions to build your professional online presence.
+        </p>
+      </div>
+
+      <div id="cp-2" class="checkpoint align-right">
+        <h1>Built for growth.</h1>
+        <p>
+          From blazing-fast static pages to powerful WordPress platforms, we
+          design mobile-friendly experiences that build customer trust.
+        </p>
+      </div>
+
+      <div id="cp-3" class="checkpoint align-left">
+        <h1>Simple. Affordable.<br />Effective.</h1>
+        <p>
+          No unnecessary complexity. We act as your trusted digital partner,
+          delivering transparent solutions that help your business thrive.
+        </p>
+      </div>
+    </div>
+
+    <div id="video-container">
+      <video
+        id="agency-video"
+        src="your-10-sec-video.mp4"
+        muted
+        playsinline
+        loop
+      ></video>
+    </div>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
